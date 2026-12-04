@@ -1,0 +1,19 @@
+ks: [5, 10, 20]
+metrics:
+  - recall
+  - hit_rate
+  - precision
+  - map
+  - mrr
+  - ndcg
+  - auc
+  - gauc
+  - logloss
+  - coverage
+  - diversity
+  - rule_violation_rate
+gauc_group_col: user_id
+report:
+  metrics_file: metrics.csv
+  ablation_file: ablation.csv
+  report_file: experiment_report.md

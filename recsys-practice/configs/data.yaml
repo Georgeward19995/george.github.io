@@ -1,0 +1,18 @@
+download_url: ""
+raw_filename: UserBehavior.csv
+demo_filename: demo_UserBehavior.csv
+demo_rows: 30000
+valid_date: "2017-12-02"
+test_date: "2017-12-03"
+train_start_date: "2017-11-25"
+train_end_date: "2017-12-01"
+behavior_weights:
+  pv: 1.0
+  fav: 2.0
+  cart: 3.0
+  buy: 5.0
+negative_ratio: 4
+negative_strategy: popular
+history_seq_len: 50
+min_user_behaviors: 3
+min_item_behaviors: 2

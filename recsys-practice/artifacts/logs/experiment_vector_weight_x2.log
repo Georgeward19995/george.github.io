@@ -1,0 +1,56 @@
+2026-11-30 13:55:07,428 | INFO    | recsys.exp.vector_weight_x2 | [experiment] start variant=vector_weight_x2 patch={'recall.fusion.weights.vector': 2.0}
+2026-11-30 13:55:07,463 | INFO    | recsys.exp.vector_weight_x2 | Cleaned raw rows: 30000
+2026-11-30 13:55:07,670 | INFO    | recsys.exp.vector_weight_x2 | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 13:55:07,709 | INFO    | recsys.exp.vector_weight_x2 | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 13:55:07,753 | INFO    | recsys.exp.vector_weight_x2 | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 13:55:08,151 | INFO    | recsys.exp.vector_weight_x2 | [features] train rows=5342 cols=26
+2026-11-30 13:55:08,309 | INFO    | recsys.exp.vector_weight_x2 | [features] valid rows=1254 cols=26
+2026-11-30 13:55:08,460 | INFO    | recsys.exp.vector_weight_x2 | [features] test rows=1150 cols=26
+2026-11-30 13:55:08,583 | INFO    | recsys.exp.vector_weight_x2 | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 13:55:08,637 | INFO    | recsys.exp.vector_weight_x2 | [recall:hot] scored_items=800
+2026-11-30 13:55:08,713 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 13:55:08,861 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 13:55:08,921 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 13:55:08,996 | INFO    | recsys.exp.vector_weight_x2 | [recall:itemcf] candidates=65100 users=217
+2026-11-30 13:55:09,224 | INFO    | recsys.exp.vector_weight_x2 | [recall:hot] candidates=43400 users=217
+2026-11-30 13:55:09,379 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] candidates=65100 users=217
+2026-11-30 13:55:11,703 | INFO    | recsys.exp.vector_weight_x2 | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 13:55:11,770 | INFO    | recsys.exp.vector_weight_x2 | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\rank\coarse_lgb.txt
+2026-11-30 13:55:12,108 | INFO    | recsys.exp.vector_weight_x2 | [coarse] input=108500 output=26040
+2026-11-30 13:55:12,344 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-11-30 13:55:12,524 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-11-30 13:55:12,706 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-11-30 13:55:12,895 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-11-30 13:55:12,895 | INFO    | recsys.exp.vector_weight_x2 | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\rank\fine_model.pt
+2026-11-30 13:55:13,513 | INFO    | recsys.exp.vector_weight_x2 | [fine] input=26040 output=6510
+2026-11-30 13:55:15,870 | INFO    | recsys.exp.vector_weight_x2 | [rerank] input=6510 output=2170 users=210
+2026-11-30 13:55:16,253 | INFO    | recsys.exp.vector_weight_x2 | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\reports\experiment_report.md
+2026-11-30 13:55:16,255 | INFO    | recsys.exp.vector_weight_x2 | [pipeline] timers={'data_prepare': 1.096, 'recall': 3.172, 'coarse_train': 0.066, 'coarse_predict': 0.342, 'fine_train': 0.783, 'fine_predict': 0.619, 'rerank': 2.356, 'evaluation': 0.385}
+2026-12-04 12:40:59,355 | INFO    | recsys.exp.vector_weight_x2 | [experiment] start variant=vector_weight_x2 patch={'recall.fusion.weights.vector': 2.0}
+2026-12-04 12:40:59,459 | INFO    | recsys.exp.vector_weight_x2 | Cleaned raw rows: 30000
+2026-12-04 12:41:00,302 | INFO    | recsys.exp.vector_weight_x2 | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-12-04 12:41:00,471 | INFO    | recsys.exp.vector_weight_x2 | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-12-04 12:41:00,646 | INFO    | recsys.exp.vector_weight_x2 | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-12-04 12:41:02,256 | INFO    | recsys.exp.vector_weight_x2 | [features] train rows=5342 cols=26
+2026-12-04 12:41:02,873 | INFO    | recsys.exp.vector_weight_x2 | [features] valid rows=1254 cols=26
+2026-12-04 12:41:03,593 | INFO    | recsys.exp.vector_weight_x2 | [features] test rows=1150 cols=26
+2026-12-04 12:41:03,875 | INFO    | recsys.exp.vector_weight_x2 | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-12-04 12:41:04,053 | INFO    | recsys.exp.vector_weight_x2 | [recall:hot] scored_items=800
+2026-12-04 12:41:04,494 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] epoch=1/3 loss=0.6929
+2026-12-04 12:41:04,727 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] epoch=2/3 loss=0.6793
+2026-12-04 12:41:04,910 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] epoch=3/3 loss=0.6661
+2026-12-04 12:41:05,089 | INFO    | recsys.exp.vector_weight_x2 | [recall:itemcf] candidates=65100 users=217
+2026-12-04 12:41:06,062 | INFO    | recsys.exp.vector_weight_x2 | [recall:hot] candidates=43400 users=217
+2026-12-04 12:41:06,634 | INFO    | recsys.exp.vector_weight_x2 | [recall:vector] candidates=65100 users=217
+2026-12-04 12:41:19,969 | INFO    | recsys.exp.vector_weight_x2 | [recall:fusion] method=rrf candidates=108500 users=217
+2026-12-04 13:32:17,384 | INFO    | recsys.exp.vector_weight_x2 | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\rank\coarse_lgb.txt
+2026-12-04 13:32:18,830 | INFO    | recsys.exp.vector_weight_x2 | [coarse] input=108500 output=26040
+2026-12-04 13:32:19,754 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-12-04 13:32:20,698 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-12-04 13:32:21,594 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-12-04 13:32:23,251 | INFO    | recsys.exp.vector_weight_x2 | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-12-04 13:32:23,251 | INFO    | recsys.exp.vector_weight_x2 | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\rank\fine_model.pt
+2026-12-04 13:32:27,087 | INFO    | recsys.exp.vector_weight_x2 | [fine] input=26040 output=6510
+2026-12-04 13:32:39,249 | INFO    | recsys.exp.vector_weight_x2 | [rerank] input=6510 output=2170 users=210
+2026-12-04 13:32:39,976 | INFO    | recsys.exp.vector_weight_x2 | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\vector_weight_x2\reports\experiment_report.md
+2026-12-04 13:32:39,977 | INFO    | recsys.exp.vector_weight_x2 | [pipeline] timers={'data_prepare': 4.369, 'recall': 16.235, 'coarse_train': 3057.411, 'coarse_predict': 1.451, 'fine_train': 4.476, 'fine_predict': 3.79, 'rerank': 12.146, 'evaluation': 0.728}

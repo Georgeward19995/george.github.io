@@ -1,0 +1,18 @@
+project_name: taobao-recsys-prototype
+seed: 2026
+log_level: INFO
+device: auto
+
+paths:
+  data_raw: data/raw
+  processed: artifacts/processed
+  recall: artifacts/recall
+  rank: artifacts/rank
+  rerank: artifacts/rerank
+  reports: artifacts/reports
+  logs: artifacts/logs
+
+runtime:
+  num_threads: 4
+  chunksize: 200000
+  demo_mode: true

@@ -1,0 +1,44 @@
+2026-11-30 13:54:50,953 | INFO    | recsys.exp.no_fine_rank | [experiment] start variant=no_fine_rank patch={'rank.fine.enabled': False}
+2026-11-30 13:54:50,990 | INFO    | recsys.exp.no_fine_rank | Cleaned raw rows: 30000
+2026-11-30 13:54:51,207 | INFO    | recsys.exp.no_fine_rank | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 13:54:51,254 | INFO    | recsys.exp.no_fine_rank | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 13:54:51,297 | INFO    | recsys.exp.no_fine_rank | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 13:54:51,686 | INFO    | recsys.exp.no_fine_rank | [features] train rows=5342 cols=26
+2026-11-30 13:54:51,843 | INFO    | recsys.exp.no_fine_rank | [features] valid rows=1254 cols=26
+2026-11-30 13:54:51,999 | INFO    | recsys.exp.no_fine_rank | [features] test rows=1150 cols=26
+2026-11-30 13:54:52,093 | INFO    | recsys.exp.no_fine_rank | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 13:54:52,142 | INFO    | recsys.exp.no_fine_rank | [recall:hot] scored_items=800
+2026-11-30 13:54:52,213 | INFO    | recsys.exp.no_fine_rank | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 13:54:52,281 | INFO    | recsys.exp.no_fine_rank | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 13:54:52,392 | INFO    | recsys.exp.no_fine_rank | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 13:54:52,461 | INFO    | recsys.exp.no_fine_rank | [recall:itemcf] candidates=65100 users=217
+2026-11-30 13:54:52,692 | INFO    | recsys.exp.no_fine_rank | [recall:hot] candidates=43400 users=217
+2026-11-30 13:54:52,852 | INFO    | recsys.exp.no_fine_rank | [recall:vector] candidates=65100 users=217
+2026-11-30 13:54:55,230 | INFO    | recsys.exp.no_fine_rank | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 13:54:55,290 | INFO    | recsys.exp.no_fine_rank | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\no_fine_rank\rank\coarse_lgb.txt
+2026-11-30 13:54:55,623 | INFO    | recsys.exp.no_fine_rank | [coarse] input=108500 output=26040
+2026-11-30 13:55:00,558 | INFO    | recsys.exp.no_fine_rank | [rerank] input=26040 output=2170 users=207
+2026-11-30 13:55:00,783 | INFO    | recsys.exp.no_fine_rank | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\no_fine_rank\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\no_fine_rank\reports\experiment_report.md
+2026-11-30 13:55:00,784 | INFO    | recsys.exp.no_fine_rank | [pipeline] timers={'data_prepare': 1.088, 'recall': 3.182, 'coarse_train': 0.059, 'coarse_predict': 0.337, 'fine_train': 0.585, 'fine_predict': 0.679, 'rerank': 4.931, 'evaluation': 0.225}
+2026-12-04 12:00:40,841 | INFO    | recsys.exp.no_fine_rank | [experiment] start variant=no_fine_rank patch={'rank.fine.enabled': False}
+2026-12-04 12:00:40,934 | INFO    | recsys.exp.no_fine_rank | Cleaned raw rows: 30000
+2026-12-04 12:00:41,895 | INFO    | recsys.exp.no_fine_rank | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-12-04 12:00:42,034 | INFO    | recsys.exp.no_fine_rank | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-12-04 12:00:42,215 | INFO    | recsys.exp.no_fine_rank | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-12-04 12:00:43,631 | INFO    | recsys.exp.no_fine_rank | [features] train rows=5342 cols=26
+2026-12-04 12:00:44,170 | INFO    | recsys.exp.no_fine_rank | [features] valid rows=1254 cols=26
+2026-12-04 12:00:44,899 | INFO    | recsys.exp.no_fine_rank | [features] test rows=1150 cols=26
+2026-12-04 12:00:45,205 | INFO    | recsys.exp.no_fine_rank | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-12-04 12:00:45,376 | INFO    | recsys.exp.no_fine_rank | [recall:hot] scored_items=800
+2026-12-04 12:00:45,631 | INFO    | recsys.exp.no_fine_rank | [recall:vector] epoch=1/3 loss=0.6929
+2026-12-04 12:00:45,898 | INFO    | recsys.exp.no_fine_rank | [recall:vector] epoch=2/3 loss=0.6793
+2026-12-04 12:00:46,181 | INFO    | recsys.exp.no_fine_rank | [recall:vector] epoch=3/3 loss=0.6661
+2026-12-04 12:00:46,402 | INFO    | recsys.exp.no_fine_rank | [recall:itemcf] candidates=65100 users=217
+2026-12-04 12:00:47,283 | INFO    | recsys.exp.no_fine_rank | [recall:hot] candidates=43400 users=217
+2026-12-04 12:00:47,850 | INFO    | recsys.exp.no_fine_rank | [recall:vector] candidates=65100 users=217
+2026-12-04 12:00:59,874 | INFO    | recsys.exp.no_fine_rank | [recall:fusion] method=rrf candidates=108500 users=217
+2026-12-04 12:01:00,041 | INFO    | recsys.exp.no_fine_rank | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\no_fine_rank\rank\coarse_lgb.txt
+2026-12-04 12:01:01,599 | INFO    | recsys.exp.no_fine_rank | [coarse] input=108500 output=26040
+2026-12-04 12:01:26,378 | INFO    | recsys.exp.no_fine_rank | [rerank] input=26040 output=2170 users=207
+2026-12-04 12:01:27,013 | INFO    | recsys.exp.no_fine_rank | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\no_fine_rank\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\no_fine_rank\reports\experiment_report.md
+2026-12-04 12:01:27,016 | INFO    | recsys.exp.no_fine_rank | [pipeline] timers={'data_prepare': 4.195, 'recall': 14.826, 'coarse_train': 0.168, 'coarse_predict': 1.564, 'fine_train': 2.586, 'fine_predict': 2.502, 'rerank': 24.773, 'evaluation': 0.638}

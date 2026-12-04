@@ -1,0 +1,31 @@
+enabled:
+  itemcf: true
+  hot: true
+  vector: true
+
+itemcf:
+  top_k: 300
+  neighbor_top_k: 80
+  weight_decay: 0.85
+
+hot:
+  top_k: 200
+  recent_days: 2
+  category_cap: 20
+
+vector:
+  top_k: 300
+  embedding_dim: 64
+  epochs: 3
+  batch_size: 512
+  learning_rate: 0.003
+  index_type: flat
+
+fusion:
+  method: rrf
+  rrf_k: 60
+  weights:
+    itemcf: 1.0
+    hot: 0.8
+    vector: 1.2
+  final_top_k: 500

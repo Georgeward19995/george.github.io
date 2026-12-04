@@ -1,0 +1,133 @@
+2026-11-30 12:50:04,907 | INFO    | recsys.pipeline | Cleaned raw rows: 30000
+2026-11-30 12:50:06,652 | INFO    | recsys.pipeline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 12:50:06,930 | INFO    | recsys.pipeline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 12:50:07,104 | INFO    | recsys.pipeline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 12:50:09,553 | INFO    | recsys.pipeline | [features] train rows=5342 cols=26
+2026-11-30 12:50:10,817 | INFO    | recsys.pipeline | [features] valid rows=1254 cols=26
+2026-11-30 12:50:11,836 | INFO    | recsys.pipeline | [features] test rows=1150 cols=26
+2026-11-30 12:50:12,654 | INFO    | recsys.pipeline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 12:50:12,960 | INFO    | recsys.pipeline | [recall:hot] scored_items=800
+2026-11-30 12:50:17,359 | INFO    | recsys.pipeline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 12:50:17,670 | INFO    | recsys.pipeline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 12:50:18,067 | INFO    | recsys.pipeline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 12:50:19,021 | INFO    | recsys.pipeline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 12:50:20,407 | INFO    | recsys.pipeline | [recall:hot] candidates=43400 users=217
+2026-11-30 12:50:21,706 | INFO    | recsys.pipeline | [recall:vector] candidates=65100 users=217
+2026-11-30 12:54:33,626 | INFO    | recsys.pipeline | Cleaned raw rows: 30000
+2026-11-30 12:54:35,277 | INFO    | recsys.pipeline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 12:54:35,440 | INFO    | recsys.pipeline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 12:54:35,610 | INFO    | recsys.pipeline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 12:54:37,880 | INFO    | recsys.pipeline | [features] train rows=5342 cols=26
+2026-11-30 12:54:38,555 | INFO    | recsys.pipeline | [features] valid rows=1254 cols=26
+2026-11-30 12:54:39,480 | INFO    | recsys.pipeline | [features] test rows=1150 cols=26
+2026-11-30 12:54:39,919 | INFO    | recsys.pipeline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 12:54:40,138 | INFO    | recsys.pipeline | [recall:hot] scored_items=800
+2026-11-30 12:54:43,585 | INFO    | recsys.pipeline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 12:54:43,924 | INFO    | recsys.pipeline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 12:54:44,177 | INFO    | recsys.pipeline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 12:54:44,544 | INFO    | recsys.pipeline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 12:54:45,673 | INFO    | recsys.pipeline | [recall:hot] candidates=43400 users=217
+2026-11-30 12:54:46,340 | INFO    | recsys.pipeline | [recall:vector] candidates=65100 users=217
+2026-11-30 12:54:59,329 | INFO    | recsys.pipeline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 12:55:59,185 | INFO    | recsys.pipeline | Cleaned raw rows: 30000
+2026-11-30 12:56:01,227 | INFO    | recsys.pipeline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 12:56:01,493 | INFO    | recsys.pipeline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 12:56:01,819 | INFO    | recsys.pipeline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 12:56:05,310 | INFO    | recsys.pipeline | [features] train rows=5342 cols=26
+2026-11-30 12:56:06,360 | INFO    | recsys.pipeline | [features] valid rows=1254 cols=26
+2026-11-30 12:56:07,732 | INFO    | recsys.pipeline | [features] test rows=1150 cols=26
+2026-11-30 12:56:08,907 | INFO    | recsys.pipeline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 12:56:09,341 | INFO    | recsys.pipeline | [recall:hot] scored_items=800
+2026-11-30 12:56:14,445 | INFO    | recsys.pipeline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 12:56:14,725 | INFO    | recsys.pipeline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 12:56:15,001 | INFO    | recsys.pipeline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 12:56:15,417 | INFO    | recsys.pipeline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 12:56:16,641 | INFO    | recsys.pipeline | [recall:hot] candidates=43400 users=217
+2026-11-30 12:56:17,362 | INFO    | recsys.pipeline | [recall:vector] candidates=65100 users=217
+2026-11-30 12:57:04,678 | INFO    | recsys.pipeline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 12:57:07,274 | INFO    | recsys.pipeline | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\coarse_lgb.txt
+2026-11-30 12:57:13,634 | INFO    | recsys.pipeline | [coarse] input=108500 output=26040
+2026-11-30 12:57:16,759 | INFO    | recsys.pipeline | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-11-30 12:57:20,729 | INFO    | recsys.pipeline | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-11-30 12:57:24,462 | INFO    | recsys.pipeline | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-11-30 12:57:28,885 | INFO    | recsys.pipeline | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-11-30 12:57:28,886 | INFO    | recsys.pipeline | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\fine_model.pt
+2026-11-30 13:54:12,934 | INFO    | recsys.pipeline | Cleaned raw rows: 30000
+2026-11-30 13:54:13,221 | INFO    | recsys.pipeline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 13:54:13,261 | INFO    | recsys.pipeline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 13:54:13,305 | INFO    | recsys.pipeline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 13:54:13,733 | INFO    | recsys.pipeline | [features] train rows=5342 cols=26
+2026-11-30 13:54:13,903 | INFO    | recsys.pipeline | [features] valid rows=1254 cols=26
+2026-11-30 13:54:14,050 | INFO    | recsys.pipeline | [features] test rows=1150 cols=26
+2026-11-30 13:54:14,147 | INFO    | recsys.pipeline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 13:54:14,187 | INFO    | recsys.pipeline | [recall:hot] scored_items=800
+2026-11-30 13:54:15,482 | INFO    | recsys.pipeline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 13:54:15,588 | INFO    | recsys.pipeline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 13:54:15,698 | INFO    | recsys.pipeline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 13:54:15,862 | INFO    | recsys.pipeline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 13:54:16,085 | INFO    | recsys.pipeline | [recall:hot] candidates=43400 users=217
+2026-11-30 13:54:16,309 | INFO    | recsys.pipeline | [recall:vector] candidates=65100 users=217
+2026-11-30 13:54:18,712 | INFO    | recsys.pipeline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 13:54:18,814 | INFO    | recsys.pipeline | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\coarse_lgb.txt
+2026-11-30 13:54:19,157 | INFO    | recsys.pipeline | [coarse] input=108500 output=26040
+2026-11-30 13:54:19,561 | INFO    | recsys.pipeline | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-11-30 13:54:19,830 | INFO    | recsys.pipeline | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-11-30 13:54:20,087 | INFO    | recsys.pipeline | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-11-30 13:54:20,318 | INFO    | recsys.pipeline | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-11-30 13:54:20,318 | INFO    | recsys.pipeline | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\fine_model.pt
+2026-11-30 13:54:21,185 | INFO    | recsys.pipeline | [fine] input=26040 output=6510
+2026-11-30 13:54:23,028 | INFO    | recsys.pipeline | [rerank] input=6510 output=2170 users=211
+2026-11-30 13:54:23,247 | INFO    | recsys.pipeline | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\reports\experiment_report.md
+2026-11-30 13:54:23,248 | INFO    | recsys.pipeline | [pipeline] timers={'data_prepare': 1.226, 'recall': 4.613, 'coarse_train': 0.103, 'coarse_predict': 0.345, 'fine_train': 1.159, 'fine_predict': 0.868, 'rerank': 1.841, 'evaluation': 0.219}
+2026-11-30 17:46:44,676 | INFO    | recsys.pipeline | Cleaned raw rows: 30000
+2026-11-30 17:46:44,933 | INFO    | recsys.pipeline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 17:46:44,972 | INFO    | recsys.pipeline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 17:46:45,011 | INFO    | recsys.pipeline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 17:46:45,435 | INFO    | recsys.pipeline | [features] train rows=5342 cols=26
+2026-11-30 17:46:45,583 | INFO    | recsys.pipeline | [features] valid rows=1254 cols=26
+2026-11-30 17:46:45,741 | INFO    | recsys.pipeline | [features] test rows=1150 cols=26
+2026-11-30 17:46:45,832 | INFO    | recsys.pipeline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 17:46:45,875 | INFO    | recsys.pipeline | [recall:hot] scored_items=800
+2026-11-30 17:46:47,186 | INFO    | recsys.pipeline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 17:46:47,253 | INFO    | recsys.pipeline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 17:46:47,317 | INFO    | recsys.pipeline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 17:46:47,464 | INFO    | recsys.pipeline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 17:46:47,730 | INFO    | recsys.pipeline | [recall:hot] candidates=43400 users=217
+2026-11-30 17:46:47,911 | INFO    | recsys.pipeline | [recall:vector] candidates=65100 users=217
+2026-11-30 17:46:50,198 | INFO    | recsys.pipeline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 17:46:50,417 | INFO    | recsys.pipeline | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\coarse_lgb.txt
+2026-11-30 17:46:50,803 | INFO    | recsys.pipeline | [coarse] input=108500 output=26040
+2026-11-30 17:46:51,059 | INFO    | recsys.pipeline | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-11-30 17:46:51,247 | INFO    | recsys.pipeline | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-11-30 17:46:51,450 | INFO    | recsys.pipeline | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-11-30 17:46:51,636 | INFO    | recsys.pipeline | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-11-30 17:46:51,636 | INFO    | recsys.pipeline | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\fine_model.pt
+2026-11-30 17:46:52,202 | INFO    | recsys.pipeline | [fine] input=26040 output=6510
+2026-11-30 17:46:54,032 | INFO    | recsys.pipeline | [rerank] input=6510 output=2170 users=211
+2026-11-30 17:50:56,109 | INFO    | recsys.pipeline | Cleaned raw rows: 30000
+2026-11-30 17:50:56,361 | INFO    | recsys.pipeline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 17:50:56,406 | INFO    | recsys.pipeline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 17:50:56,448 | INFO    | recsys.pipeline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 17:50:56,928 | INFO    | recsys.pipeline | [features] train rows=5342 cols=26
+2026-11-30 17:50:57,126 | INFO    | recsys.pipeline | [features] valid rows=1254 cols=26
+2026-11-30 17:50:57,313 | INFO    | recsys.pipeline | [features] test rows=1150 cols=26
+2026-11-30 17:50:57,407 | INFO    | recsys.pipeline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 17:50:57,452 | INFO    | recsys.pipeline | [recall:hot] scored_items=800
+2026-11-30 17:50:58,380 | INFO    | recsys.pipeline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 17:50:58,442 | INFO    | recsys.pipeline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 17:50:58,499 | INFO    | recsys.pipeline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 17:50:58,592 | INFO    | recsys.pipeline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 17:50:58,864 | INFO    | recsys.pipeline | [recall:hot] candidates=43400 users=217
+2026-11-30 17:50:59,094 | INFO    | recsys.pipeline | [recall:vector] candidates=65100 users=217
+2026-11-30 17:51:01,610 | INFO    | recsys.pipeline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 17:51:01,704 | INFO    | recsys.pipeline | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\coarse_lgb.txt
+2026-11-30 17:51:02,085 | INFO    | recsys.pipeline | [coarse] input=108500 output=26040
+2026-11-30 17:51:02,350 | INFO    | recsys.pipeline | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-11-30 17:51:02,539 | INFO    | recsys.pipeline | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-11-30 17:51:02,889 | INFO    | recsys.pipeline | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-11-30 17:51:03,084 | INFO    | recsys.pipeline | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-11-30 17:51:03,084 | INFO    | recsys.pipeline | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\rank\fine_model.pt
+2026-11-30 17:51:03,680 | INFO    | recsys.pipeline | [fine] input=26040 output=6510
+2026-11-30 17:51:05,465 | INFO    | recsys.pipeline | [rerank] input=6510 output=2170 users=211
+2026-11-30 17:51:05,681 | INFO    | recsys.pipeline | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\reports\experiment_report.md
+2026-11-30 17:51:05,682 | INFO    | recsys.pipeline | [pipeline] timers={'data_prepare': 1.288, 'recall': 4.251, 'coarse_train': 0.094, 'coarse_predict': 0.383, 'fine_train': 0.997, 'fine_predict': 0.597, 'rerank': 1.783, 'evaluation': 0.217}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# 中间产物（可由 scripts 重新生成）
+*.parquet
+*.pkl
+*.joblib
+
+# 编辑器 / 工具
+.codebuddy/
+.vscode/
+.idea/
+.DS_Store
+
+# 环境变量
+.env

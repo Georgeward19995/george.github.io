@@ -1,0 +1,56 @@
+2026-11-30 13:54:32,309 | INFO    | recsys.exp.baseline | [experiment] start variant=baseline patch={}
+2026-11-30 13:54:32,380 | INFO    | recsys.exp.baseline | Cleaned raw rows: 30000
+2026-11-30 13:54:32,681 | INFO    | recsys.exp.baseline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-11-30 13:54:32,748 | INFO    | recsys.exp.baseline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-11-30 13:54:32,807 | INFO    | recsys.exp.baseline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-11-30 13:54:33,589 | INFO    | recsys.exp.baseline | [features] train rows=5342 cols=26
+2026-11-30 13:54:33,867 | INFO    | recsys.exp.baseline | [features] valid rows=1254 cols=26
+2026-11-30 13:54:34,129 | INFO    | recsys.exp.baseline | [features] test rows=1150 cols=26
+2026-11-30 13:54:34,290 | INFO    | recsys.exp.baseline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-11-30 13:54:34,359 | INFO    | recsys.exp.baseline | [recall:hot] scored_items=800
+2026-11-30 13:54:35,663 | INFO    | recsys.exp.baseline | [recall:vector] epoch=1/3 loss=0.6929
+2026-11-30 13:54:35,752 | INFO    | recsys.exp.baseline | [recall:vector] epoch=2/3 loss=0.6793
+2026-11-30 13:54:35,835 | INFO    | recsys.exp.baseline | [recall:vector] epoch=3/3 loss=0.6661
+2026-11-30 13:54:35,967 | INFO    | recsys.exp.baseline | [recall:itemcf] candidates=65100 users=217
+2026-11-30 13:54:36,227 | INFO    | recsys.exp.baseline | [recall:hot] candidates=43400 users=217
+2026-11-30 13:54:36,441 | INFO    | recsys.exp.baseline | [recall:vector] candidates=65100 users=217
+2026-11-30 13:54:39,346 | INFO    | recsys.exp.baseline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-11-30 13:54:39,431 | INFO    | recsys.exp.baseline | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\rank\coarse_lgb.txt
+2026-11-30 13:54:39,843 | INFO    | recsys.exp.baseline | [coarse] input=108500 output=26040
+2026-11-30 13:54:40,136 | INFO    | recsys.exp.baseline | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-11-30 13:54:40,354 | INFO    | recsys.exp.baseline | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-11-30 13:54:40,581 | INFO    | recsys.exp.baseline | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-11-30 13:54:40,846 | INFO    | recsys.exp.baseline | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-11-30 13:54:40,846 | INFO    | recsys.exp.baseline | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\rank\fine_model.pt
+2026-11-30 13:54:41,825 | INFO    | recsys.exp.baseline | [fine] input=26040 output=6510
+2026-11-30 13:54:44,051 | INFO    | recsys.exp.baseline | [rerank] input=6510 output=2170 users=211
+2026-11-30 13:54:44,265 | INFO    | recsys.exp.baseline | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\reports\experiment_report.md
+2026-11-30 13:54:44,266 | INFO    | recsys.exp.baseline | [pipeline] timers={'data_prepare': 1.891, 'recall': 5.136, 'coarse_train': 0.084, 'coarse_predict': 0.415, 'fine_train': 1.001, 'fine_predict': 0.98, 'rerank': 2.223, 'evaluation': 0.215}
+2026-12-04 11:59:54,104 | INFO    | recsys.exp.baseline | [experiment] start variant=baseline patch={}
+2026-12-04 11:59:54,264 | INFO    | recsys.exp.baseline | Cleaned raw rows: 30000
+2026-12-04 11:59:55,484 | INFO    | recsys.exp.baseline | [data] train samples=5342 positive_rate=0.2003 dates=7
+2026-12-04 11:59:55,661 | INFO    | recsys.exp.baseline | [data] valid samples=1254 positive_rate=0.2002 dates=1
+2026-12-04 11:59:55,847 | INFO    | recsys.exp.baseline | [data] test samples=1150 positive_rate=0.2000 dates=1
+2026-12-04 11:59:57,415 | INFO    | recsys.exp.baseline | [features] train rows=5342 cols=26
+2026-12-04 11:59:58,084 | INFO    | recsys.exp.baseline | [features] valid rows=1254 cols=26
+2026-12-04 11:59:58,844 | INFO    | recsys.exp.baseline | [features] test rows=1150 cols=26
+2026-12-04 11:59:59,148 | INFO    | recsys.exp.baseline | [recall:itemcf] users=2000 items=800 nnz=49195
+2026-12-04 11:59:59,285 | INFO    | recsys.exp.baseline | [recall:hot] scored_items=800
+2026-12-04 12:00:02,869 | INFO    | recsys.exp.baseline | [recall:vector] epoch=1/3 loss=0.6929
+2026-12-04 12:00:03,100 | INFO    | recsys.exp.baseline | [recall:vector] epoch=2/3 loss=0.6793
+2026-12-04 12:00:03,287 | INFO    | recsys.exp.baseline | [recall:vector] epoch=3/3 loss=0.6661
+2026-12-04 12:00:03,654 | INFO    | recsys.exp.baseline | [recall:itemcf] candidates=65100 users=217
+2026-12-04 12:00:04,680 | INFO    | recsys.exp.baseline | [recall:hot] candidates=43400 users=217
+2026-12-04 12:00:05,254 | INFO    | recsys.exp.baseline | [recall:vector] candidates=65100 users=217
+2026-12-04 12:00:16,414 | INFO    | recsys.exp.baseline | [recall:fusion] method=rrf candidates=108500 users=217
+2026-12-04 12:00:16,500 | INFO    | recsys.exp.baseline | [coarse] best_iteration=2 valid_auc=0.5144 model=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\rank\coarse_lgb.txt
+2026-12-04 12:00:16,837 | INFO    | recsys.exp.baseline | [coarse] input=108500 output=26040
+2026-12-04 12:00:17,056 | INFO    | recsys.exp.baseline | [fine] epoch=1/6 loss=0.5877 valid_auc=0.4820
+2026-12-04 12:00:17,206 | INFO    | recsys.exp.baseline | [fine] epoch=2/6 loss=0.5314 valid_auc=0.4823
+2026-12-04 12:00:17,355 | INFO    | recsys.exp.baseline | [fine] epoch=3/6 loss=0.5192 valid_auc=0.4816
+2026-12-04 12:00:17,519 | INFO    | recsys.exp.baseline | [fine] epoch=4/6 loss=0.5138 valid_auc=0.4791
+2026-12-04 12:00:17,519 | INFO    | recsys.exp.baseline | [fine] best_auc=0.4823 checkpoint=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\rank\fine_model.pt
+2026-12-04 12:00:18,057 | INFO    | recsys.exp.baseline | [fine] input=26040 output=6510
+2026-12-04 12:00:19,542 | INFO    | recsys.exp.baseline | [rerank] input=6510 output=2170 users=211
+2026-12-04 12:00:19,726 | INFO    | recsys.exp.baseline | [eval] metrics=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\reports\metrics.csv report=C:\Users\huawei\CodeBuddy\推荐系统练习\artifacts\ablation\baseline\reports\experiment_report.md
+2026-12-04 12:00:19,726 | INFO    | recsys.exp.baseline | [pipeline] timers={'data_prepare': 4.869, 'recall': 17.422, 'coarse_train': 0.086, 'coarse_predict': 0.341, 'fine_train': 0.679, 'fine_predict': 0.539, 'rerank': 1.483, 'evaluation': 0.184}
